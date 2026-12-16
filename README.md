@@ -24,7 +24,7 @@ A complete system built with Next.js to manage purchased and sold products, idea
 ### Backend & Database
 
 - **Prisma** - Modern ORM for TypeScript
-- **SQLite** - Local database
+- **PostgreSQL (Supabase)** - Production relational database via Prisma ORM
 - **Zod** - Schema validation
 
 ### Forms & UX
